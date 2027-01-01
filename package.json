@@ -39,7 +39,7 @@
     "@biomejs/biome": "2.6.12",
     "@rolldown/plugin-babel": "0.3.2",
     "@tailwindcss/vite": "^4.2.2",
-    "@types/chrome": "0.3.9",
+    "@types/chrome": "0.3.10",
     "@types/node": "25.9.13",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
@@ -53,7 +53,7 @@
     "vite": "8.4.6",
     "vite-bundle-visualizer": "1.2.1",
     "vitest": "4.1.12",
-    "web-ext": "10.8.0",
+    "web-ext": "10.10.0",
     "webextension-polyfill": "0.12.0"
   }
 }
